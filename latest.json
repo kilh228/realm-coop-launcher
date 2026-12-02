@@ -1,4 +1,1 @@
-{
-  "payload": "{\"product\":\"realm-coop-launcher\",\"version\":\"0.5.17\",\"file\":\"Realm-Coop-Setup-0.5.17.exe\",\"sequence\":50017,\"size\":148187383,\"sha256\":\"fbd783b3907d561b1f5803d2ae1474b1e5f4d2e7713d20997ca6b4bdbe675460\"}",
-  "signature": "Ir75230z3evBwWhlQmFLdedJA0Zlhlt6dz/cHUqiMnzGcyuMK7u8wAXFMoxomAxI4W1dIWoYfjhEuJGFUHWwAQ=="
-}
+{"payload":"{\"product\":\"realm-coop-launcher\",\"version\":\"0.6.2\",\"file\":\"Realm-Coop-Setup-0.6.2.exe\",\"sequence\":60002,\"size\":183690811,\"sha256\":\"ccc5fc18218e61034e3fc22ce839d61355842fa6c12fb358b31169572768c092\"}","signature":"y9ZdweguJLdcX1b87BiMUDghwdwoKqGzfrrcm0S7K4EGKgcGlkekagv6xbjVF65qp6sr9a0CGIR4wcPQmyEYAQ=="}
